@@ -253,18 +253,18 @@ url = "https://github.com/opentofu/opentofu/releases/download/v1.11.5/tofu_1.11.
 url_api = "https://api.github.com/repos/opentofu/opentofu/releases/assets/354856987"
 
 [[tools.ruby]]
-version = "3.3.10"
+version = "3.3.14"
 backend = "core:ruby"
-specifiers = ["3.3.10"]
+specifiers = ["3.3.14"]
 
 [tools.ruby."platforms.windows-x64"]
-checksum = "sha256:80203102617b216dc0bcdcc8c21cc3889aa3fde7f15860e2e22ee5487480f694"
-url = "https://github.com/oneclick/rubyinstaller2/releases/download/RubyInstaller-3.3.10-1/rubyinstaller-3.3.10-1-x64.7z"
+checksum = "sha256:03b6ed68fba9e632f0f6e93af99c1bc55315e1bfad0296a105268296cbcdb8ba"
+url = "https://github.com/oneclick/rubyinstaller2/releases/download/RubyInstaller-3.3.14-1/rubyinstaller-3.3.14-1-x64.7z"
 
 [[tools.ruby]]
-version = "3.3.10"
+version = "3.3.14"
 backend = "core:ruby"
-specifiers = ["3.3.10"]
+specifiers = ["3.3.14"]
 
 [tools.ruby.options]
 compile = "false"
@@ -273,31 +273,31 @@ ruby_build_repo = "https://github.com/rbenv/ruby-build.git"
 ruby_install = "false"
 
 [tools.ruby."platforms.linux-arm64"]
-checksum = "sha256:dd21bb5f8a4c677475b67d910bdea30b07befdd82b827f785e7ad96ee3675c88"
-url = "https://github.com/jdx/ruby/releases/download/3.3.10-5/ruby-3.3.10.arm64_linux.tar.gz"
+checksum = "sha256:0cc7d58912e0eb507cd122cdf46e48f48352a9a247752187471e4eac04bf3337"
+url = "https://github.com/jdx/ruby/releases/download/3.3.14-1/ruby-3.3.14.arm64_linux.tar.gz"
 provenance = "github-attestations"
 
 [tools.ruby."platforms.linux-arm64-musl"]
-checksum = "sha256:b555baa467a306cfc8e6c6ed24d0d27b27e9a1bed1d91d95509859eac6b0e928"
-url = "https://cache.ruby-lang.org/pub/ruby/3.3/ruby-3.3.10.tar.gz"
+checksum = "sha256:d0438ee291b0cacaf97c7a71df4c939d7f3265c8c2d1b8ffe27311f71fc680b0"
+url = "https://cache.ruby-lang.org/pub/ruby/3.3/ruby-3.3.14.tar.gz"
 
 [tools.ruby."platforms.linux-x64"]
-checksum = "sha256:09d06c132a98a5c9ac462b2c5ebdf81e22205f26e62a4f591bffdfd1ece66100"
-url = "https://github.com/jdx/ruby/releases/download/3.3.10-5/ruby-3.3.10.x86_64_linux.tar.gz"
+checksum = "sha256:0d9eeb16d9a962fd5ff3e2bf7f2c2df7017e7ffe98fb2af5418381429f3ee333"
+url = "https://github.com/jdx/ruby/releases/download/3.3.14-1/ruby-3.3.14.x86_64_linux.tar.gz"
 provenance = "github-attestations"
 
 [tools.ruby."platforms.linux-x64-musl"]
-checksum = "sha256:b555baa467a306cfc8e6c6ed24d0d27b27e9a1bed1d91d95509859eac6b0e928"
-url = "https://cache.ruby-lang.org/pub/ruby/3.3/ruby-3.3.10.tar.gz"
+checksum = "sha256:d0438ee291b0cacaf97c7a71df4c939d7f3265c8c2d1b8ffe27311f71fc680b0"
+url = "https://cache.ruby-lang.org/pub/ruby/3.3/ruby-3.3.14.tar.gz"
 
 [tools.ruby."platforms.macos-arm64"]
-checksum = "sha256:d49beb6cf15f29d27c8b66de0ea033a3283f2dad9b5e474cf7da906ebc672a35"
-url = "https://github.com/jdx/ruby/releases/download/3.3.10-5/ruby-3.3.10.macos.tar.gz"
+checksum = "sha256:f06fa214ee67e5642aa99ff9ba1ed2afbe09892c0b4731f1b266fd9fc433e02c"
+url = "https://github.com/jdx/ruby/releases/download/3.3.14-1/ruby-3.3.14.macos.tar.gz"
 provenance = "github-attestations"
 
 [tools.ruby."platforms.macos-x64"]
-checksum = "sha256:b555baa467a306cfc8e6c6ed24d0d27b27e9a1bed1d91d95509859eac6b0e928"
-url = "https://cache.ruby-lang.org/pub/ruby/3.3/ruby-3.3.10.tar.gz"
+checksum = "sha256:d0438ee291b0cacaf97c7a71df4c939d7f3265c8c2d1b8ffe27311f71fc680b0"
+url = "https://cache.ruby-lang.org/pub/ruby/3.3/ruby-3.3.14.tar.gz"
 
 [[tools.sops]]
 version = "3.12.1"

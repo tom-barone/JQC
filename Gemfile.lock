@@ -767,7 +767,7 @@ DEPENDENCIES
   web-console (~> 4.2.1)
 
 RUBY VERSION
-  ruby 3.3.10p183
+  ruby 3.3.14
 
 BUNDLED WITH
   4.0.5
