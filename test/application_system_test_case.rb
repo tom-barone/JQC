@@ -14,6 +14,7 @@ require 'helpers/application_create'
 require 'helpers/navigation'
 require 'helpers/cookies'
 require 'helpers/suburbs'
+require 'helpers/chrome_reset'
 
 class ApplicationSystemTestCase < ActionDispatch::SystemTestCase
   driven_by :selenium, using: :headless_chrome, screen_size: [1400, 1400]
