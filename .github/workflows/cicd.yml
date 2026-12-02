@@ -99,6 +99,11 @@ jobs:
           # Make bundler use our cached gems
           bundle config set --local path vendor/bundle
           just install
+        env:
+          # tflint --init fetches plugin releases from the GitHub API,
+          # which rate limits unauthenticated requests from shared
+          # runner IPs, so authenticate them
+          GITHUB_TOKEN: "${{ secrets.GITHUB_TOKEN }}"
 
       - name: "Lint"
         run: "just lint"
