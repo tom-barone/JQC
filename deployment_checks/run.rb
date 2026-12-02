@@ -4,6 +4,7 @@ ENV['RAILS_ENV'] ||= 'development'
 require_relative '../config/environment'
 require 'minitest/autorun'
 require 'minitest/reporters'
+require_relative '../test/helpers/chrome_reset'
 
 # We don't want to report any test results and possibly expose sensitive data
 class MinimalReporter < Minitest::Reporters::DefaultReporter
