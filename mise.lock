@@ -96,6 +96,14 @@ url = "https://github.com/FiloSottile/age/releases/download/v1.3.1/age-v1.3.1-wi
 url_api = "https://api.github.com/repos/FiloSottile/age/releases/assets/333752673"
 provenance = "github-attestations"
 
+[[tools."gem:ruby-lsp"]]
+version = "0.27.0.beta5"
+backend = "gem:ruby-lsp"
+specifiers = [
+    "0.27.0.beta5",
+    "latest",
+]
+
 [[tools.hadolint]]
 version = "2.14.0"
 backend = "aqua:hadolint/hadolint"
