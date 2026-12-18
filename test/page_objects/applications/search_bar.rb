@@ -27,14 +27,13 @@ module Applications
     end
 
     def click_search
+      # Turbo replaces the <body> when it renders the search response. Mark
+      # the current body and wait for the mark to go away, so we never read
+      # the old results table while the response is still on its way.
+      execute_script("document.body.dataset.stale = ''")
       click_on SEARCH_BUTTON
-      # Turbo marks the form with [aria-busy] while the submission is in
-      # flight and the <html> element with [aria-busy] until the new page
-      # has rendered. Wait for the whole cycle so we never read the old
-      # results table while the response is still on its way.
-      has_css?('[aria-busy]', wait: 1)
 
-      assert_no_selector '[aria-busy]'
+      assert_no_selector 'body[data-stale]'
     end
 
     def click_clear_search
